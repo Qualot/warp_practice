@@ -20,3 +20,12 @@ def simple_kernel(
 
     #write result back to memory
     c[tid] = r
+
+
+wp.launch(kernel=simple_kernel, 
+          dim=1024, 
+          inputs=[a, b, c], 
+          device="cuda")
+
+i = wp.tid()
+
