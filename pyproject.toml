@@ -8,6 +8,8 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "ipympl>=0.10.0",
+    "matplotlib>=3.11.2",
     "warp-lang>=1.19.0",
 ]
 
