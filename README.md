@@ -1,5 +1,5 @@
 # warp_practice
-practice of NVIDIA warp
+practice of NVIDIA warp official tutorial
 
 ## Usage
 ```
